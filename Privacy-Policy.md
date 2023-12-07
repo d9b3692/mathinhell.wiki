@@ -1,0 +1,13 @@
+Math Core A+ Privacy Policy
+
+The app("Math Core A+") do NOT collect, save, keep, share, use user's privacy.
+
+The app can be used without any user's privacy or data.
+
+---
+
+개인정보처리방침
+
+이 앱(지극히 현실적인 수학)은 개인 정보를 수집하거나, 저장하거나, 공유하거나 사용하지 않습니다.
+
+어떠한 개인 정보 없이도 앱을 사용할 수 있습니다.
