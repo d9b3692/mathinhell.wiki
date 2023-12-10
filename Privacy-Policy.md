@@ -4,8 +4,8 @@ The app("Math Core A+") do NOT collect, save, keep, share, use user's privacy DI
 
 The app can be used without any user's privacy or data.
 
-1. Apple's In-app Purchase
-User's informations to purchase subscription may collected by Apple.
+1. Apple's In-app Purchase  
+User's informations to purchase subscription may collected by Apple.  
 https://www.apple.com/legal/privacy/
 
 ---
@@ -16,6 +16,6 @@ https://www.apple.com/legal/privacy/
 
 어떠한 개인 정보 없이도 앱을 사용할 수 있습니다.
 
-1. 애플 인앱결제
-구독을 결제하기 위해 애플이 개인정보를 수집할 수 있습니다.
+1. 애플 인앱결제  
+구독을 결제하기 위해 애플이 개인정보를 수집할 수 있습니다.  
 https://www.apple.com/kr/legal/privacy/
